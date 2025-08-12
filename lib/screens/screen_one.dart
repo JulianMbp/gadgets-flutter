@@ -9,7 +9,11 @@ class ScreenOne extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Pantalla 1'),
+        title: const Text('🏠 Pantalla Principal'),
+        backgroundColor: Colors.blue[600],
+        foregroundColor: Colors.white,
+        centerTitle: true,
+        elevation: 0,
       ),
       body: Stack(
         children: [

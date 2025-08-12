@@ -22,7 +22,11 @@ class _ScreenThreeState extends State<ScreenThree> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Pantalla 3'),
+        title: const Text('📝 Lista de Elementos'),
+        backgroundColor: Colors.blue[600],
+        foregroundColor: Colors.white,
+        centerTitle: true,
+        elevation: 0,
       ),
       body: ListView.builder(
         itemCount: _items.length,

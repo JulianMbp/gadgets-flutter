@@ -26,7 +26,11 @@ class _ScreenTwoState extends State<ScreenTwo> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Pantalla 2'),
+        title: const Text('🔢 Contador'),
+        backgroundColor: Colors.blue[600],
+        foregroundColor: Colors.white,
+        centerTitle: true,
+        elevation: 0,
       ),
       body: Center(
         child: Column(

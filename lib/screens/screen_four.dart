@@ -205,8 +205,10 @@ class _ScreenFourState extends State<ScreenFour> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('🌍 Reloj Mundial'),
-        backgroundColor: Colors.transparent,
+        backgroundColor: Colors.blue[600],
+        foregroundColor: Colors.white,
         elevation: 0,
+        centerTitle: true,
         actions: [
           Container(
             margin: const EdgeInsets.only(right: 10),
@@ -215,7 +217,7 @@ class _ScreenFourState extends State<ScreenFour> {
               icon: const Icon(Icons.add_location, color: Colors.white),
               label: const Text('Elegir Países', style: TextStyle(color: Colors.white)),
               style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.blue[600],
+                backgroundColor: Colors.blue[800],
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(20),
                 ),
